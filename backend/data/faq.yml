@@ -1,0 +1,305 @@
+# ============================================================
+# Base de Conhecimento — Associação Cívica Esperança Criciúma
+# Sigla: ACEC  |  Fundada em 2005
+# Arquivo usado para treinar o chatbot de atendimento
+# ============================================================
+
+associacao:
+  nome: "Associação Cívica Esperança Criciúma"
+  sigla: "ACEC"
+  ano_fundacao: 2005
+  cidade: "Criciúma - SC"
+
+intencoes:
+
+  # ---------- SAUDAÇÃO ----------
+  - id: saudacao
+    perguntas:
+      - "Olá"
+      - "Oi"
+      - "Oi tudo bem"
+      - "Bom dia"
+      - "Boa tarde"
+      - "Boa noite"
+      - "Olá preciso de ajuda"
+      - "Ei, pode me atender?"
+    resposta: >
+      Olá! Bem-vindo ao atendimento da ACEC — Associação Cívica Esperança Criciúma! 😊
+      Estou aqui para responder suas dúvidas sobre a nossa associação.
+      Pode perguntar sobre como se associar, reuniões, projetos sociais, doações e muito mais!
+
+  # ---------- DESPEDIDA ----------
+  - id: despedida
+    perguntas:
+      - "Tchau"
+      - "Até logo"
+      - "Até mais"
+      - "Encerrando"
+      - "Obrigado, tchau"
+      - "Preciso ir embora"
+      - "Até a próxima"
+      - "Tenho que ir, falou"
+      - "Falou, abraços"
+      - "Vou indo, obrigado"
+    resposta: >
+      Até logo! Foi um prazer atendê-lo(a). Se tiver mais dúvidas, pode voltar quando quiser.
+      Juntos por uma Criciúma melhor! 🌟
+
+  # ---------- AGRADECIMENTO ----------
+  - id: agradecimento
+    perguntas:
+      - "Obrigado"
+      - "Muito obrigado"
+      - "Valeu"
+      - "Agradeço a informação"
+      - "Obrigado pela ajuda"
+      - "Grato"
+    resposta: >
+      Fico feliz em ajudar! 😊 Qualquer outra dúvida, estou à disposição.
+      Lembre-se: a ACEC é feita por pessoas que acreditam em um mundo melhor!
+
+  # ---------- O QUE É A ACEC ----------
+  - id: o_que_e
+    perguntas:
+      - "O que é a ACEC?"
+      - "Me fale sobre a associação"
+      - "O que é essa organização?"
+      - "O que vocês fazem?"
+      - "Pra que serve a associação?"
+      - "O que é a Associação Cívica Esperança?"
+    resposta: >
+      A ACEC — Associação Cívica Esperança Criciúma — é uma organização sem fins lucrativos
+      fundada em 2005 por líderes comunitários de Criciúma-SC. Nossa missão é promover
+      o desenvolvimento social, cultural e cívico da nossa região por meio de projetos
+      voluntários, campanhas solidárias e formação de lideranças comprometidas com
+      o bem coletivo.
+
+  # ---------- MISSÃO E VALORES ----------
+  - id: missao_valores
+    perguntas:
+      - "Qual é a missão da ACEC?"
+      - "Quais são os valores da associação?"
+      - "O que vocês defendem?"
+      - "Qual o propósito da ACEC?"
+      - "Quais são os princípios de vocês?"
+      - "Qual o objetivo da associação?"
+      - "Para que a ACEC foi criada?"
+      - "Qual a finalidade da associação?"
+    resposta: >
+      Nossa missão é: "Servir ao próximo, fortalecer a comunidade e inspirar lideranças."
+      Nossos valores fundamentais são:
+      • Serviço voluntário e solidariedade
+      • Ética e transparência em todas as ações
+      • Respeito à diversidade e inclusão social
+      • Comprometimento com o desenvolvimento sustentável
+      • Amizade e espírito de cooperação entre os membros
+
+  # ---------- HISTÓRIA ----------
+  - id: historia
+    perguntas:
+      - "Como surgiu a associação?"
+      - "Qual é a história da ACEC?"
+      - "Quando foi fundada a ACEC?"
+      - "Quem criou a associação?"
+      - "Como a ACEC começou?"
+      - "Quando foi criada a organização?"
+      - "Qual a origem da associação?"
+      - "Há quantos anos a ACEC existe?"
+    resposta: >
+      A ACEC foi fundada em 12 de março de 2005 por um grupo de 18 profissionais
+      criciumenses que queriam retribuir à comunidade. Inspirados no modelo de clubes
+      de serviço internacionais como o Rotary e o Lions, criaram uma associação com
+      identidade própria e foco no sul catarinense. Hoje contamos com mais de 120
+      sócios ativos e já impactamos mais de 15.000 pessoas com nossos projetos.
+
+  # ---------- COMO SE ASSOCIAR ----------
+  - id: associar_se
+    perguntas:
+      - "Como faço para me associar?"
+      - "Como me associar?"
+      - "Quero ser sócio"
+      - "Como entro pra associação?"
+      - "Como me torno membro?"
+      - "Quero fazer parte da ACEC"
+      - "Como participar da associação?"
+      - "Tenho interesse em ser sócio"
+      - "Quero me cadastrar como membro"
+      - "Processo para virar sócio"
+      - "Quero me inscrever na ACEC"
+    resposta: >
+      Para se associar à ACEC, o processo é simples:
+      1️⃣ Compareça a uma de nossas reuniões abertas (às terças-feiras, 19h) para conhecer
+         nossos projetos e os sócios;
+      2️⃣ Preencha o formulário de admissão (disponível no site ou na sede);
+      3️⃣ Um sócio padrinho acompanhará seu processo de ingresso;
+      4️⃣ Sua candidatura é votada na próxima assembleia mensal.
+      Qualquer pessoa maior de 18 anos com interesse em servir pode se candidatar!
+
+  # ---------- REQUISITOS ----------
+  - id: requisitos
+    perguntas:
+      - "Quais são os requisitos para ser sócio?"
+      - "Quem pode se associar?"
+      - "Tem algum critério para entrar?"
+      - "Qualquer pessoa pode ser sócia?"
+      - "Preciso ter alguma qualificação?"
+      - "Existe alguma restrição para ser membro?"
+    resposta: >
+      Os requisitos para se tornar sócio da ACEC são:
+      • Ter 18 anos ou mais
+      • Residir ou trabalhar na região de Criciúma
+      • Ter boa reputação na comunidade
+      • Comprometer-se a participar das reuniões e projetos
+      • Ser apresentado por um sócio padrinho (facilitamos esse contato)
+      Não há restrições de profissão, religião, gênero ou partido político.
+      Valorizamos a diversidade!
+
+  # ---------- MENSALIDADE ----------
+  - id: mensalidade
+    perguntas:
+      - "Quanto custa a mensalidade?"
+      - "Tem que pagar pra ser sócio?"
+      - "Qual o valor da mensalidade?"
+      - "É pago ser membro?"
+      - "Quanto custa fazer parte?"
+      - "Existe taxa de adesão?"
+      - "Preciso pagar algo?"
+      - "Qual é o valor da contribuição mensal?"
+      - "Tem algum custo para participar?"
+      - "Quanto é a contribuição?"
+      - "Qual o preço para ser sócio?"
+    resposta: >
+      A mensalidade da ACEC é de R$ 80,00/mês, que cobre os custos operacionais
+      da associação e financia nossos projetos sociais. Existe também uma taxa
+      de adesão única de R$ 100,00 no ato da admissão.
+      Oferecemos isenção ou desconto para estudantes e pessoas em vulnerabilidade
+      social — basta solicitar ao presidente da associação.
+      Lembramos que toda a gestão é voluntária e os recursos vão direto para a comunidade!
+
+  # ---------- REUNIÕES ----------
+  - id: reunioes
+    perguntas:
+      - "Quando são as reuniões?"
+      - "Com que frequência vocês se reúnem?"
+      - "Qual o horário das reuniões?"
+      - "Onde acontecem as reuniões?"
+      - "Quando é a próxima reunião?"
+      - "As reuniões são abertas?"
+      - "Posso ir a uma reunião antes de me associar?"
+    resposta: >
+      Nossas reuniões acontecem toda terça-feira, às 19h00, na sede da ACEC
+      (Rua Henrique Lage, 1.240 — Centro, Criciúma-SC).
+      A reunião dura em média 1h30 e inclui:
+      • Apresentação de relatórios dos projetos
+      • Votações e deliberações
+      • Palestra ou tema da semana
+      Visitantes são sempre bem-vindos! Não precisa ser sócio para assistir.
+      Também temos uma assembleia geral mensal (1ª segunda-feira de cada mês).
+
+  # ---------- AÇÕES SOCIAIS ----------
+  - id: acoes_sociais
+    perguntas:
+      - "Quais são os projetos sociais de vocês?"
+      - "Que tipo de ação social vocês fazem?"
+      - "Vocês ajudam a comunidade como?"
+      - "Que trabalhos voluntários a ACEC realiza?"
+      - "Quais projetos vocês têm?"
+      - "O que vocês já fizeram pela comunidade?"
+      - "Quais são as iniciativas de vocês?"
+    resposta: >
+      A ACEC mantém atualmente os seguintes projetos:
+      🏫 "Escola em Ação" — reforço escolar para crianças em vulnerabilidade
+      📚 "Leitura Transforma" — distribuição de livros e alfabetização de adultos
+      🌿 "Criciúma Verde" — plantio de mudas e educação ambiental
+      🍽 "Mesa Solidária" — distribuição de cestas básicas mensalmente
+      👴 "Amigo Sênior" — visitas e atividades para idosos em asilos
+      💉 "Saúde na Comunidade" — campanhas de vacinação e prevenção
+      Já beneficiamos mais de 15.000 pessoas desde nossa fundação!
+
+  # ---------- DOAÇÃO / AJUDAR SEM SER SÓCIO ----------
+  - id: doar
+    perguntas:
+      - "Como posso fazer uma doação?"
+      - "Quero ajudar sem ser sócio"
+      - "Como contribuir com a associação?"
+      - "Como posso apoiar a ACEC?"
+      - "Posso ajudar sem me associar?"
+      - "Quero contribuir com vocês"
+      - "Existe como colaborar sem ser membro?"
+    resposta: >
+      Claro! Há várias formas de ajudar a ACEC sem ser sócio:
+      💰 Doações financeiras: Banco Sicoob | Ag. 0001 | C/C 12345-6 | CNPJ 12.345.678/0001-90
+      📦 Doações de materiais: alimentos, roupas, livros, materiais escolares (aceitos na sede)
+      🤝 Voluntariado pontual: participe de ações e eventos específicos sem compromisso fixo
+      🏢 Patrocínio empresarial: sua empresa pode apoiar nossos projetos com IPCC/ISS dedutível
+      Entre em contato pelo e-mail doacoes@acec-criciuma.org.br ou pelo WhatsApp (48) 3333-4444.
+
+  # ---------- LOCALIZAÇÃO ----------
+  - id: localizacao
+    perguntas:
+      - "Onde fica a sede?"
+      - "Qual o endereço da ACEC?"
+      - "Como chego até vocês?"
+      - "Onde se localiza a associação?"
+      - "Qual o endereço de vocês?"
+      - "Onde posso encontrar a ACEC?"
+    resposta: >
+      Nossa sede fica na:
+      📍 Rua Henrique Lage, 1.240 — Centro, Criciúma-SC — CEP 88801-431
+      Horário de atendimento presencial: Segunda a Sexta, das 14h às 18h
+      Estamos próximos ao Terminal Central de Criciúma (300m).
+      Ponto de referência: em frente à Praça Nereu Ramos.
+
+  # ---------- CONTATO ----------
+  - id: contato
+    perguntas:
+      - "Como entrar em contato?"
+      - "Qual o telefone da ACEC?"
+      - "Qual o e-mail de vocês?"
+      - "Como falo com alguém?"
+      - "Tem WhatsApp?"
+      - "Qual o site de vocês?"
+      - "Onde posso ligar?"
+    resposta: >
+      Nossos canais de contato:
+      📱 WhatsApp: (48) 3333-4444
+      📞 Telefone fixo: (48) 3322-1234
+      📧 E-mail geral: contato@acec-criciuma.org.br
+      🌐 Site: www.acec-criciuma.org.br
+      📷 Instagram: @acec.criciuma
+      💼 LinkedIn: Associação Cívica Esperança Criciúma
+      Respondemos todos os contatos em até 48 horas úteis.
+
+  # ---------- VOLUNTÁRIO x SÓCIO ----------
+  - id: voluntario_vs_socio
+    perguntas:
+      - "Qual a diferença entre voluntário e sócio?"
+      - "Posso ser voluntário sem ser sócio?"
+      - "O que é diferente entre sócio e voluntário?"
+      - "Sócio e voluntário é a mesma coisa?"
+      - "Qual a diferença entre colaborar e ser membro?"
+    resposta: >
+      Ótima pergunta! Há diferenças importantes:
+      🏅 SÓCIO: paga mensalidade, tem direito a voto nas assembleias, pode ocupar cargos
+         de liderança, participa de todas as reuniões e representa a ACEC oficialmente.
+      🤲 VOLUNTÁRIO: colabora em projetos e eventos específicos, sem vínculo fixo,
+         sem mensalidade, sem direito a voto. Ideal para quem quer ajudar
+         mas ainda não pode se comprometer com a rotina de sócio.
+      Muitos voluntários eventualmente se tornam sócios após conhecerem melhor a associação!
+
+  # ---------- EVENTOS ABERTOS ----------
+  - id: eventos
+    perguntas:
+      - "Tem eventos abertos ao público?"
+      - "Posso participar de eventos sem ser sócio?"
+      - "Quais eventos vocês promovem?"
+      - "Vocês fazem eventos públicos?"
+      - "Quando tem evento aberto?"
+      - "Como fico sabendo dos eventos?"
+    resposta: >
+      Sim! A ACEC realiza vários eventos abertos ao público ao longo do ano:
+      🎪 Feira Solidária (bimestral) — venda de produtos artesanais para arrecadação
+      🏃 Caminhada pela Paz (anual, em setembro) — percurso pelas praças de Criciúma
+      🎓 Seminário de Liderança (anual) — palestras com líderes comunitários
+      🎄 Natal Solidário (dezembro) — distribuição de brinquedos e confraternização
+      📢 Siga nosso Instagram @acec.criciuma para ficar por dentro de todos os eventos!

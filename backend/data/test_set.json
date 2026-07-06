@@ -1,0 +1,114 @@
+[
+  {
+    "pergunta": "Oi, boa tarde!",
+    "intencao_esperada": "saudacao"
+  },
+  {
+    "pergunta": "Olá, alguém pode me atender?",
+    "intencao_esperada": "saudacao"
+  },
+  {
+    "pergunta": "Até logo, obrigado",
+    "intencao_esperada": "despedida"
+  },
+  {
+    "pergunta": "Tenho que ir, falou",
+    "intencao_esperada": "despedida"
+  },
+  {
+    "pergunta": "Valeu pela atenção",
+    "intencao_esperada": "agradecimento"
+  },
+  {
+    "pergunta": "Gostaria de conhecer a ACEC melhor",
+    "intencao_esperada": "o_que_e"
+  },
+  {
+    "pergunta": "Qual o objetivo da associação?",
+    "intencao_esperada": "missao_valores"
+  },
+  {
+    "pergunta": "Quando foi criada a organização?",
+    "intencao_esperada": "historia"
+  },
+  {
+    "pergunta": "Quero me inscrever como membro",
+    "intencao_esperada": "associar_se"
+  },
+  {
+    "pergunta": "Como faço para aderir à associação?",
+    "intencao_esperada": "associar_se"
+  },
+  {
+    "pergunta": "Existe algum pré-requisito para ingressar?",
+    "intencao_esperada": "requisitos"
+  },
+  {
+    "pergunta": "Há algum critério de admissão?",
+    "intencao_esperada": "requisitos"
+  },
+  {
+    "pergunta": "Qual é o valor da contribuição mensal?",
+    "intencao_esperada": "mensalidade"
+  },
+  {
+    "pergunta": "Tem algum custo para participar?",
+    "intencao_esperada": "mensalidade"
+  },
+  {
+    "pergunta": "Qual o dia e horário dos encontros?",
+    "intencao_esperada": "reunioes"
+  },
+  {
+    "pergunta": "Os encontros são semanais ou mensais?",
+    "intencao_esperada": "reunioes"
+  },
+  {
+    "pergunta": "Que iniciativas sociais vocês desenvolvem?",
+    "intencao_esperada": "acoes_sociais"
+  },
+  {
+    "pergunta": "Vocês têm algum projeto de assistência social?",
+    "intencao_esperada": "acoes_sociais"
+  },
+  {
+    "pergunta": "Posso contribuir financeiramente sem virar membro?",
+    "intencao_esperada": "doar"
+  },
+  {
+    "pergunta": "Como apoiar a causa de vocês?",
+    "intencao_esperada": "doar"
+  },
+  {
+    "pergunta": "Qual é o local da sede?",
+    "intencao_esperada": "localizacao"
+  },
+  {
+    "pergunta": "Como eu chego até a associação?",
+    "intencao_esperada": "localizacao"
+  },
+  {
+    "pergunta": "Tem um número para eu ligar?",
+    "intencao_esperada": "contato"
+  },
+  {
+    "pergunta": "Qual o e-mail para contato?",
+    "intencao_esperada": "contato"
+  },
+  {
+    "pergunta": "Um voluntário tem os mesmos direitos que um sócio?",
+    "intencao_esperada": "voluntario_vs_socio"
+  },
+  {
+    "pergunta": "Tem eventos que qualquer pessoa pode ir?",
+    "intencao_esperada": "eventos"
+  },
+  {
+    "pergunta": "Vocês promovem festivais ou feiras?",
+    "intencao_esperada": "eventos"
+  },
+  {
+    "pergunta": "xpto zzz nonsense aleatório sem sentido",
+    "intencao_esperada": "nao_entendeu"
+  }
+]

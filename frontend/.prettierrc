@@ -1,0 +1,12 @@
+{
+  "tabWidth": 4,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "semi": true,
+  "jsxSingleQuote": true,
+  "printWidth": 120,
+  "useTabs": false,
+  "arrowParens": "avoid",
+  "endOfLine": "auto"
+}

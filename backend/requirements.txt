@@ -1,0 +1,29 @@
+# ============================================================
+# requirements.txt — Chatbot ACEC (Trabalho Final IA — UNESC)
+# ============================================================
+# Instale com: pip install -r requirements.txt
+#
+# Após instalar, baixe o modelo spaCy para português:
+#   python -m spacy download pt_core_news_sm
+# ============================================================
+
+# Motor do chatbot
+chatterbot==1.2.14      # motor de busca por similaridade + storage SQLite
+spacy>=3.8.0            # usado internamente pelo ChatterBot
+
+# API Web
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# PLN / NLP (pré-processamento didático em português)
+nltk>=3.8.1
+scikit-learn>=1.5.0     # usado no evaluate.py (métricas)
+
+# Dados
+pyyaml>=6.0.1
+numpy>=1.26.0
+
+# Avaliação / Visualização
+matplotlib>=3.9.0
+seaborn>=0.13.2
